@@ -1,6 +1,6 @@
 'use client';
 
-import { Suspense, useEffect, useState } from 'react';
+import { Suspense, useState } from 'react';
 import { Container, Flex, Heading, Icon, Text } from '@chakra-ui/react';
 
 import Link from 'next/link';
@@ -120,10 +120,9 @@ export default function Page() {
 }
 
 function DemoBoardSegment() {
-  const [client, setClient] = useState<ApolloClient>();
-  useEffect(() => {
-    if (demoBoardId) setClient(setupGraphQLClient(true));
-  }, []);
+  const [client] = useState<ApolloClient | undefined>(() =>
+    demoBoardId ? setupGraphQLClient(true) : undefined
+  );
   return (
     <Segment className="zoomOnHover demoBoard">
       {demoBoardId && (
