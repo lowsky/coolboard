@@ -52,7 +52,7 @@ pnpm build
 - `prisma/` – Prisma schema and migration files.
 - `.continue/` – Continue configuration (rules, templates).
 - `smoketest/` – Cypress e2e tests.
-- Configuration files: `next.config.js`, `tsconfig.json`, `.eslintrc.*`, `.prettierrc`.
+- Configuration files: `next.config.js`, `tsconfig.json`, `.oxlintrc.json`, `.prettierrc`.
 
 ## 4. Development Workflow
 - **Coding standards** – ESLint + Prettier, TypeScript strict mode.
