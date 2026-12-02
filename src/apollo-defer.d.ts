@@ -12,7 +12,7 @@ import '@apollo/client';
 import { Defer20220824Handler } from '@apollo/client/incremental';
 
 declare module '@apollo/client' {
-  // eslint-disable-next-line @typescript-eslint/no-empty-object-type
+  // oxlint-disable-next-line typescript/no-empty-object-type
   export interface TypeOverrides extends Defer20220824Handler.TypeOverrides {}
 }
 

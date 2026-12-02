@@ -49,7 +49,7 @@ export default function Imprint() {
         <Text>
           Diese Seite verwendet den Inter Typeface https://rsms.me/inter/
           (originated by Rasmus, @rsms on github), lizensiert unter der{' '}
-          <a href="/sil-openfont-license.txt">Open Font License (OFL)</a>
+          <Link href="/sil-openfont-license.txt">Open Font License (OFL)</Link>
         </Text>
         <Heading as="h3">Haftung für Inhalte</Heading>
         <Text>
