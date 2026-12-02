@@ -20,8 +20,12 @@ export default defineConfig([
   ...configNext,
 
   // Preserve the project's pre-existing choice of react/prop-types
-  // (the official config sets it to 'off')
-  { rules: { 'react/prop-types': 'warn' } },
+  // (the official config sets it to 'off'). Scoped to the official config's
+  // file set - the react plugin is only defined for those extensions.
+  {
+    files: ['**/*.{js,jsx,mjs,ts,tsx,mts,cts}'],
+    rules: { 'react/prop-types': 'warn' },
+  },
 
   // useDisableIntrospection (Yoga) and the local useAuth() are plugin
   // factories at module scope, not React hooks - known false positive
@@ -46,7 +50,8 @@ export default defineConfig([
 
   includeIgnoreFile(gitignorePath),
   {
-    // ignore the smoketest folder and generated files
-    ignores: ['smoketest/', 'src/gql/'],
+    // ignore the smoketest folder and generated files; .agents is local
+    // agent tooling (untracked) with vendored build bundles
+    ignores: ['smoketest/', 'src/gql/', '.agents/'],
   },
 ]);
