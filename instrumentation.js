@@ -5,7 +5,7 @@ export async function register() {
     const { register } = await import('./server/instrumentation-node');
     register();
 
-    // eslint-disable-next-line @typescript-eslint/no-unused-expressions
+    // oxlint-disable-next-line eslint/no-unused-expressions
     isLocalDev && console.log('otel+instana node loaded');
     return;
   }
@@ -13,6 +13,6 @@ export async function register() {
   const { register } = await import('./server/instrumentation-edge');
   register();
 
-  // eslint-disable-next-line @typescript-eslint/no-unused-expressions
+  // oxlint-disable-next-line eslint/no-unused-expressions
   isLocalDev && console.log('otel+instana edge loaded');
 }

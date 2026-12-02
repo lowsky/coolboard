@@ -1,4 +1,4 @@
-/* eslint-disable @typescript-eslint/no-unused-vars */
+/* oxlint-disable eslint/no-unused-vars */
 import { Board, List, User } from 'server/src/schema/generated/prisma/client';
 
 import builder from './schemaBuilder';
