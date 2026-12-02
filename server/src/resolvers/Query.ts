@@ -14,7 +14,7 @@ import { isLocalDev } from '../helpers/logging';
 import type { Ctxt } from './Context';
 
 export default {
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  // oxlint-disable-next-line eslint/no-unused-vars
   async ping(_parent: any, _args: any, _ctx: Ctxt): Promise<string> {
     return 'pong';
   },
