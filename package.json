@@ -53,7 +53,7 @@
     "start": "next dev",
     "start:comment": "next dev",
     "start-production": "next start",
-    "lint": "eslint src app server ",
+    "lint": "eslint .",
     "trigger-e2e-smoke": "sh trigger-circleci-smoke.sh",
     "smoketest": "cd smoketest; yarn --immutable ; yarn cy open --e2e -b electron",
     "build": "pnpm run metainfo && pnpm run prisma:generate && next build",
