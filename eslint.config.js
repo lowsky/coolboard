@@ -1,66 +1,52 @@
 // @ts-check
 
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
 import js from '@eslint/js';
 import tseslint from 'typescript-eslint';
+import configNext from 'eslint-config-next';
 import prettierConfigRecommended from 'eslint-plugin-prettier/recommended';
-import reactHooks from 'eslint-plugin-react-hooks';
-import reactPlugin from 'eslint-plugin-react';
-import nextPlugin from '@next/eslint-plugin-next';
-
-import { fixupPluginRules } from '@eslint/compat';
-
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-
-const gitignorePath = path.resolve(__dirname, '.gitignore');
-
 import { defineConfig, includeIgnoreFile } from 'eslint/config';
 
+const gitignorePath = new URL('./.gitignore', import.meta.url).pathname;
+
 export default defineConfig([
+  // Official Next.js flat config: next rules, react, react-hooks, import,
+  // jsx-a11y, tseslint parser for .ts/.tsx, node+browser globals,
+  // global ignores for .next/**, out/**, build/**, next-env.d.ts
+  ...configNext,
+
+  // Preserve the project's pre-existing choice of react/prop-types
+  // (the official config sets it to 'off'). Scoped to the official config's
+  // file set - the react plugin is only defined for those extensions.
   {
-    files: ['**/*.{js,ts,tsx}'],
-    plugins: {
-      '@next/next': fixupPluginRules(nextPlugin),
-    },
-    rules: {
-      ...nextPlugin.configs.recommended.rules,
-      ...nextPlugin.configs['core-web-vitals'].rules,
-    },
+    files: ['**/*.{js,jsx,mjs,ts,tsx,mts,cts}'],
+    rules: { 'react/prop-types': 'warn' },
   },
+
+  // useDisableIntrospection (Yoga) and the local useAuth() are plugin
+  // factories at module scope, not React hooks - known false positive
+  // (the old config worked around it by scoping react-hooks to js/tsx)
+  {
+    files: ['app/api/graphql/route.ts'],
+    rules: { 'react-hooks/rules-of-hooks': 'off' },
+  },
+
+  // Pothos resolver files intentionally use anonymous default-export objects
+  { rules: { 'import/no-anonymous-default-export': 'off' } },
+
   js.configs.recommended,
   ...tseslint.configs.recommended,
+
   {
     // temporary until code get changed
     rules: { '@typescript-eslint/no-explicit-any': 'off' },
   },
+
   prettierConfigRecommended,
-  {
-    files: ['**/*.{js,tsx}'],
-    plugins: {
-      react: reactPlugin,
-    },
-    settings: { react: { version: '19' } },
-    rules: {
-      ...reactPlugin.configs.recommended.rules,
-      'react/prop-types': 'warn',
-      // import React is not needed, so ignoring this rule
-      'react/react-in-jsx-scope': 0,
-    },
-  },
-  {
-    // Hint: specifying files was needed - else useDisableIntrospection and use Auth in non JSX failed
-    files: ['**/*.{js,tsx}'],
-    ...reactHooks.configs.flat['recommended-latest'],
-    rules: {
-      'react-hooks/rules-of-hooks': 'error',
-      'react-hooks/exhaustive-deps': 'warn',
-    },
-  },
+
   includeIgnoreFile(gitignorePath),
   {
-    // ignore the smoketest folder and generated files
-    ignores: ['smoketest/', 'src/gql/'],
+    // ignore the smoketest folder and generated files; .agents is local
+    // agent tooling (untracked) with vendored build bundles
+    ignores: ['smoketest/', 'src/gql/', '.agents/'],
   },
 ]);
