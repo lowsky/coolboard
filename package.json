@@ -94,7 +94,7 @@
     "@typescript/native": "npm:typescript@7.0.2",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "typescript-eslint": "8.73.0",
-    "ws": "8.23.0"
+    "ws": "8.23.1"
   },
   "browserslist": [
     ">0.2%",
