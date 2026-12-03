@@ -1,3 +1,16 @@
 prisma
 node_modules
 .next/types/routes.d.ts
+smoketest/**
+*.md
+*.mdx
+pnpm-lock.yaml
+tsconfig*.json
+biome-example.json
+next-env.d.ts
+.agents/
+src/gql/
+server/src/schema/generated
+public/favicons/html_code.html
+.next-docs/
+.idea/

@@ -89,7 +89,6 @@ export const Board = ({ boardId, readonly = false }: BoardProps) => {
 
   const [moveCard] = useMutation(MoveCard2Doc);
 
-
   const [activeCard, setActiveCard] = useState<Card | undefined>();
 
   function handleDragStart(event: DragStartEvent) {
@@ -136,9 +135,7 @@ export const Board = ({ boardId, readonly = false }: BoardProps) => {
   }
 
   return (
-    <DragDropProvider
-      onDragStart={handleDragStart}
-      onDragEnd={handleDragEnd}>
+    <DragDropProvider onDragStart={handleDragStart} onDragEnd={handleDragEnd}>
       <BoardContainer
         addListToBoard={addList}
         deleteLists={deleteLists}
