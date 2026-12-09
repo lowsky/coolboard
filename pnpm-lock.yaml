@@ -201,8 +201,8 @@ importers:
         specifier: 11.14.0
         version: 11.14.0(@types/react@19.3.3)(react@19.3.1)
       '@escape.tech/graphql-armor-block-field-suggestions':
-        specifier: 3.0.1
-        version: 3.0.1
+        specifier: 3.0.2
+        version: 3.0.2
       '@graphql-typed-document-node/core':
         specifier: 3.2.0
         version: 3.2.0(graphql@17.1.0)
@@ -936,8 +936,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@escape.tech/graphql-armor-block-field-suggestions@3.0.1':
-    resolution: {integrity: sha512-pZ+5aFgGW/pUul7nDOZ3PoeWAd9kLDspQ0R+fpz2aTjdIT0yI+f+ZbAGeTVmr5RypRDwjwokG/HjWoxTYTcRwQ==}
+  '@escape.tech/graphql-armor-block-field-suggestions@3.0.2':
+    resolution: {integrity: sha512-e06d7C9HhhVVqiqltNf0R8CWzxM0e0qs8Gpa0nmXVOFeIIKpj6VO9O9tq/2jkWVwqVa/LQRnBQyU9ZxuXZHQcg==}
     engines: {node: '>=18.0.0'}
 
   '@eslint-community/eslint-utils@4.10.1':
@@ -6608,7 +6608,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@escape.tech/graphql-armor-block-field-suggestions@3.0.1':
+  '@escape.tech/graphql-armor-block-field-suggestions@3.0.2':
     dependencies:
       graphql: 16.15.0
     optionalDependencies:
