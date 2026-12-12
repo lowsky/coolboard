@@ -198,12 +198,6 @@
         "eslint/prefer-rest-params": "error",
         "eslint/prefer-spread": "error"
       }
-    },
-    {
-      "files": ["app/api/graphql/route.ts"],
-      "rules": {
-        "react/rules-of-hooks": "off"
-      }
     }
   ],
   "options": {

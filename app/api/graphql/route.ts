@@ -24,6 +24,7 @@ const authenticatedHandler = createYoga<ServerCtxt>({
   batching: true,
   landingPage: true,
   plugins: [
+    // oxlint-disable-next-line react-hooks/rules-of-hooks
     useDisableIntrospection({
       isDisabled: () => !isLocalDev,
     }),
@@ -31,6 +32,7 @@ const authenticatedHandler = createYoga<ServerCtxt>({
      * GraphQL suggestions are messages (`Did you mean ...`) that help you to adjust your query.
      */
     blockFieldSuggestionsPlugin(),
+    // oxlint-disable-next-line react-hooks/rules-of-hooks
     useAuth(),
   ],
   context: async ({ request }) => {
