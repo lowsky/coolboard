@@ -5,13 +5,13 @@ __metadata:
   version: 10
   cacheKey: 10c0
 
-"@clerk/backend@npm:^3.36.0":
-  version: 3.36.0
-  resolution: "@clerk/backend@npm:3.36.0"
+"@clerk/backend@npm:^3.37.0":
+  version: 3.37.0
+  resolution: "@clerk/backend@npm:3.37.0"
   dependencies:
     "@clerk/shared": "npm:^4.53.0"
     standardwebhooks: "npm:^1.0.0"
-  checksum: 10c0/1c23347fdb43b2d9c6abd4678a554dcfb1f3185f655fdfeacf5001791bef49625316b1964509120dcf684a6868a67187e5bf9c5dbc6dc026fed654a1aaed46a7
+  checksum: 10c0/12609163e76c48d960d809f6286f8b031f3e938015a8fbec761b35ee30d65bf94df01a38edbf9bc30addcb705f7b52a23f03b781049237b1782ff10268f19365
   languageName: node
   linkType: hard
 
@@ -35,11 +35,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@clerk/testing@npm:2.3.13":
-  version: 2.3.13
-  resolution: "@clerk/testing@npm:2.3.13"
+"@clerk/testing@npm:2.3.16":
+  version: 2.3.16
+  resolution: "@clerk/testing@npm:2.3.16"
   dependencies:
-    "@clerk/backend": "npm:^3.36.0"
+    "@clerk/backend": "npm:^3.37.0"
     "@clerk/shared": "npm:^4.53.0"
     dotenv: "npm:17.2.2"
   peerDependencies:
@@ -50,7 +50,7 @@ __metadata:
       optional: true
     cypress:
       optional: true
-  checksum: 10c0/aa0d0721e324e722de901306a0c1dbfa643e7471cdd73d07b16718dd8e4ff7a9b6cdf2a78470ecbf29bc67f9d27ae10275052e5493fe0337b7ce97d9a2036264
+  checksum: 10c0/e2e6097e5554c29cba8e131a9b0dc6781767fd88aec267d5766d10edaf2120293aeda25fdb3a7d3a4fcad12e938f0c6cabd74fced21bec1753a290e663d0369b
   languageName: node
   linkType: hard
 
@@ -567,7 +567,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "coolboard-smoketests@workspace:."
   dependencies:
-    "@clerk/testing": "npm:2.3.13"
+    "@clerk/testing": "npm:2.3.16"
     cypress: "npm:16.3.0"
     typescript: "npm:7.0.2"
   languageName: unknown
