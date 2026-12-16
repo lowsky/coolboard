@@ -29,7 +29,6 @@ workflows:
     jobs:
       - test
 
-
 executors:
   cypress-executor:
     docker:
