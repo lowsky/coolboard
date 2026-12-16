@@ -49,7 +49,8 @@ export default function Imprint() {
         <Text>
           Diese Seite verwendet den Inter Typeface https://rsms.me/inter/
           (originated by Rasmus, @rsms on github), lizensiert unter der{' '}
-          {// oxlint-disable-next-line next/no-html-link-for-pages
+          {
+            // oxlint-disable-next-line next/no-html-link-for-pages
             <a href="/sil-openfont-license.txt">Open Font License (OFL)</a>
           }
         </Text>
