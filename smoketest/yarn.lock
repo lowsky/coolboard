@@ -5,19 +5,19 @@ __metadata:
   version: 10
   cacheKey: 10c0
 
-"@clerk/backend@npm:^3.39.0":
-  version: 3.39.0
-  resolution: "@clerk/backend@npm:3.39.0"
+"@clerk/backend@npm:^3.41.0":
+  version: 3.41.0
+  resolution: "@clerk/backend@npm:3.41.0"
   dependencies:
-    "@clerk/shared": "npm:^4.53.3"
+    "@clerk/shared": "npm:^4.55.0"
     standardwebhooks: "npm:^1.0.0"
-  checksum: 10c0/194d8f96f77dfe482c13227a11cc6053e5adbbce38f2267cfcd91ca156b0abcd6ed742d78863927fad34cb8396c8b265f1528808ed29bc2e93048abe533eeb51
+  checksum: 10c0/dec0411bb6ac104e64c271951914d5a8898abe05d4f661f54b4c21d3702579d539402139b28804abc13da0973eb42b22670d78bd5b96ffb2921686810d6aac9f
   languageName: node
   linkType: hard
 
-"@clerk/shared@npm:^4.53.3":
-  version: 4.53.3
-  resolution: "@clerk/shared@npm:4.53.3"
+"@clerk/shared@npm:^4.55.0":
+  version: 4.55.0
+  resolution: "@clerk/shared@npm:4.55.0"
   dependencies:
     "@tanstack/query-core": "npm:^5.101.4"
     dequal: "npm:2.0.3"
@@ -31,16 +31,16 @@ __metadata:
       optional: true
     react-dom:
       optional: true
-  checksum: 10c0/4c3830593a3a7bdc92d0bee1ef061136bac164209be8eb14c2bd454d2599e0fc5be107418d69736d5144b411b32fbba0745727e2a658bafac0d87090d7116185
+  checksum: 10c0/1defb5eecd290be5b9aec82d418419b6f8b5ca34f6a6666900c2a8ac5f72784b0fcbf4519026972f016088731a19312f7621a4498952470801d74cfea7f7035c
   languageName: node
   linkType: hard
 
-"@clerk/testing@npm:2.3.19":
-  version: 2.3.19
-  resolution: "@clerk/testing@npm:2.3.19"
+"@clerk/testing@npm:2.3.22":
+  version: 2.3.22
+  resolution: "@clerk/testing@npm:2.3.22"
   dependencies:
-    "@clerk/backend": "npm:^3.39.0"
-    "@clerk/shared": "npm:^4.53.3"
+    "@clerk/backend": "npm:^3.41.0"
+    "@clerk/shared": "npm:^4.55.0"
     dotenv: "npm:17.2.2"
   peerDependencies:
     "@playwright/test": ^1
@@ -50,7 +50,7 @@ __metadata:
       optional: true
     cypress:
       optional: true
-  checksum: 10c0/4b5bc29bd474e29949e074709b7353c0ad397055946dffbb83d7c5142358a075c59596d9be42651cd82ba8d04d47e077267bfdc757f3bdf5c712ee309c380228
+  checksum: 10c0/8c25e6c1a30b803575aafd91038d186e2a200b83c1df76aa8da0848fff0ec3d97021a2866c6314d3e2a14b330c34625558a84c97fc5d0eadcd3227e2f70d0524
   languageName: node
   linkType: hard
 
@@ -567,7 +567,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "coolboard-smoketests@workspace:."
   dependencies:
-    "@clerk/testing": "npm:2.3.19"
+    "@clerk/testing": "npm:2.3.22"
     cypress: "npm:16.3.0"
     typescript: "npm:7.0.2"
   languageName: unknown
