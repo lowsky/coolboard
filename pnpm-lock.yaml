@@ -231,14 +231,14 @@ importers:
         specifier: 0.35.0
         version: 0.35.0
       '@pothos/core':
-        specifier: 4.18.1
-        version: 4.18.1(graphql@17.1.0)
+        specifier: 4.18.2
+        version: 4.18.2(graphql@17.1.0)
       '@pothos/plugin-prisma':
-        specifier: 4.17.4
-        version: 4.17.4(@pothos/core@4.18.1(graphql@17.1.0))(@prisma/client@7.10.1(@typescript/typescript6@6.0.2)(prisma@7.10.1(@types/node@26.6.11)(@types/react@19.3.4)(@typescript/typescript6@6.0.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))(graphql@17.1.0)
+        specifier: 4.18.0
+        version: 4.18.0(@pothos/core@4.18.2(graphql@17.1.0))(@prisma/client@7.10.1(@typescript/typescript6@6.0.2)(prisma@7.10.1(@types/node@26.6.11)(@types/react@19.3.4)(@typescript/typescript6@6.0.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))(graphql@17.1.0)
       '@pothos/plugin-with-input':
         specifier: 4.1.5
-        version: 4.1.5(@pothos/core@4.18.1(graphql@17.1.0))(graphql@17.1.0)
+        version: 4.1.5(@pothos/core@4.18.2(graphql@17.1.0))(graphql@17.1.0)
       '@prisma/adapter-neon':
         specifier: 7.10.1
         version: 7.10.1
@@ -2511,13 +2511,13 @@ packages:
     resolution: {integrity: sha512-+1VkjdD0QBLPodGrJUeqarH8VAIvQODIbwh9XpP5Syisf7YoQgsJKPNFoqqLQlu+VQ/tVSshMR6loPMn8U+dPg==}
     engines: {node: '>=14'}
 
-  '@pothos/core@4.18.1':
-    resolution: {integrity: sha512-BkrVQ9e50jL+hRiR7bF5LVhJ62uzgpMATM4wANsiLQXPCpBCOSw5OTT3cEJYob1j8YaZYJe/gm+2K9O0tPHOEw==}
+  '@pothos/core@4.18.2':
+    resolution: {integrity: sha512-eju80E+NDbCBlN6jW9rcaKWqSerqT0ahg+GRaMlEU5Mxe/7qRQB/fUUt8kFLD/XEMPpOZxxKNr5p5asyn/iaYw==}
     peerDependencies:
       graphql: ^16.10.0 || ^17.0.0
 
-  '@pothos/plugin-prisma@4.17.4':
-    resolution: {integrity: sha512-avmFEeXI3IAU29E88xNtYGWUnaYcJPdjjiV5O8y2jDWuUCn6bqKCX4TaTF7McnrRmBrmhsW1R3JAT4EkTjm9jQ==}
+  '@pothos/plugin-prisma@4.18.0':
+    resolution: {integrity: sha512-SeBrjvXp8tQG+oTLkXL4NEDDhUiqGaNV1E+2DKxu0jJKqaxOxxyeuMWaHdb2Hud1xCkh8pAZkmZ1fb7+SgFRKw==}
     hasBin: true
     peerDependencies:
       '@pothos/core': '*'
@@ -7352,26 +7352,26 @@ snapshots:
   '@pkgjs/parseargs@0.11.0':
     optional: true
 
-  '@pothos/core@4.18.1(graphql@17.1.0)':
+  '@pothos/core@4.18.2(graphql@17.1.0)':
     dependencies:
       graphql: 17.1.0
 
-  '@pothos/plugin-prisma@4.17.4(@pothos/core@4.18.1(graphql@17.1.0))(@prisma/client@7.10.1(@typescript/typescript6@6.0.2)(prisma@7.10.1(@types/node@26.6.11)(@types/react@19.3.4)(@typescript/typescript6@6.0.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))(graphql@17.1.0)':
+  '@pothos/plugin-prisma@4.18.0(@pothos/core@4.18.2(graphql@17.1.0))(@prisma/client@7.10.1(@typescript/typescript6@6.0.2)(prisma@7.10.1(@types/node@26.6.11)(@types/react@19.3.4)(@typescript/typescript6@6.0.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))(graphql@17.1.0)':
     dependencies:
-      '@pothos/core': 4.18.1(graphql@17.1.0)
-      '@pothos/selection-mapper': 0.3.1(@pothos/core@4.18.1(graphql@17.1.0))(graphql@17.1.0)
+      '@pothos/core': 4.18.2(graphql@17.1.0)
+      '@pothos/selection-mapper': 0.3.1(@pothos/core@4.18.2(graphql@17.1.0))(graphql@17.1.0)
       '@prisma/client': 7.10.1(@typescript/typescript6@6.0.2)(prisma@7.10.1(@types/node@26.6.11)(@types/react@19.3.4)(@typescript/typescript6@6.0.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       '@prisma/generator-helper': 7.10.1
       graphql: 17.1.0
 
-  '@pothos/plugin-with-input@4.1.5(@pothos/core@4.18.1(graphql@17.1.0))(graphql@17.1.0)':
+  '@pothos/plugin-with-input@4.1.5(@pothos/core@4.18.2(graphql@17.1.0))(graphql@17.1.0)':
     dependencies:
-      '@pothos/core': 4.18.1(graphql@17.1.0)
+      '@pothos/core': 4.18.2(graphql@17.1.0)
       graphql: 17.1.0
 
-  '@pothos/selection-mapper@0.3.1(@pothos/core@4.18.1(graphql@17.1.0))(graphql@17.1.0)':
+  '@pothos/selection-mapper@0.3.1(@pothos/core@4.18.2(graphql@17.1.0))(graphql@17.1.0)':
     dependencies:
-      '@pothos/core': 4.18.1(graphql@17.1.0)
+      '@pothos/core': 4.18.2(graphql@17.1.0)
       graphql: 17.1.0
 
   '@preact/signals-core@1.14.5': {}
